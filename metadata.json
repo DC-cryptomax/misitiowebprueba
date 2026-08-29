@@ -1,0 +1,6 @@
+{
+  "name": "Panela & Frutas - Cupcakes Artesanales",
+  "description": "Aplicación de pedidos en línea y seguimiento en tiempo real para cupcakes artesanales con zumo y pulpa de frutas regionales endulzados con panela.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
